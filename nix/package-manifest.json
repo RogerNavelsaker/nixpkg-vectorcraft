@@ -3,15 +3,15 @@
     "type": "github-release",
     "owner": "storytold",
     "repo": "vectorcraft",
-    "version": "0.26.0",
-    "tag": "v0.26.0",
-    "archive": "vectorcraft-0.26.0-linux-x86_64.tar.gz",
-    "url": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-x86_64.tar.gz",
-    "hash": "sha256-Rq8QVCnb95nhFQEj7RnkDFRuz+Knept5Cim3Q4zkhpE="
+    "version": "0.27.0",
+    "tag": "v0.27.0",
+    "archive": "vectorcraft-0.27.0-linux-x86_64.tar.gz",
+    "url": "https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-0.27.0-linux-x86_64.tar.gz",
+    "hash": "sha256-HRvqo2+3AcUDorSXO9nZpALzVXeba2iON1WoSDouGPc="
   },
   "package": {
     "repo": "vectorcraft",
-    "version": "0.26.0"
+    "version": "0.27.0"
   },
   "binary": {
     "name": "vectorcraft"
